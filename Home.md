@@ -25,13 +25,15 @@ Example:
 	• Navigate to the location of the file and upload it to your repository.
 	• Copy the link to the file.
 
-Example: 
+Example:
+
 ![image](https://user-images.githubusercontent.com/127198435/223400417-4e0cfd72-116c-4347-9762-80ca24a625ea.png)
 	
 ### 3. Steps to create a Mail Link
 	• Where what is in the [] is the label and the actual link is in ().
 	• Syntax: Just like any web link, but start with mailto: [link text](mailto:email address).
-Example: 
+Example:
+
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
 ### 4. Steps to Create a Link to YouTube Video
@@ -39,5 +41,6 @@ Example:
 	• Link to the video https://www.youtube.com/watch?v=Z-vZuBXoCmk is the link to your YouTube video;
 	• Link to the thumbnail of your video. It is in this part of the code: <img src="https://img.youtube.com/vi/Z-vZuBXoCmk/o.jpg" style="width:100%;">
 Example: 
+
 https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/This-is-My-First-Page-Here
 
